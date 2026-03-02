@@ -1,0 +1,110 @@
+.p-0 {
+    padding: 0 !important;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.transfer-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.transfer-table th,
+.transfer-table td {
+    padding: var(--space-sm) var(--space-md);
+    border-bottom: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.transfer-table th {
+    background-color: var(--background-bg);
+    color: var(--text-muted);
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.text-right {
+    text-align: right !important;
+}
+
+.transfer-table tbody tr:hover {
+    background-color: var(--background-bg);
+}
+
+.player-info,
+.club-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.player-info {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.player-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border-color);
+    flex-shrink: 0;
+}
+
+.player-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.player-name {
+    font-weight: 600;
+    color: var(--tm-accent);
+}
+
+.player-meta {
+    font-size: 0.75rem;
+}
+
+.club-logo-small {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.club-name {
+    font-weight: 500;
+}
+
+.transfer-fee {
+    font-weight: 700;
+    color: var(--text-main);
+    background-color: var(--background-bg);
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    display: inline-block;
+}
+
+.widget-footer {
+    padding: var(--space-sm) var(--space-md);
+    text-align: center;
+    background-color: var(--background-bg);
+    border-top: 1px solid var(--border-color);
+}
+
+.view-all-link {
+    color: var(--tm-accent);
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.view-all-link:hover {
+    text-decoration: underline;
+}

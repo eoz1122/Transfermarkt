@@ -1,0 +1,36 @@
+.app-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1;
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-xl);
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* 2/3 for main content, 1/3 for sidebar */
+    gap: var(--space-lg);
+}
+
+.home-main-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.home-sidebar-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+@media (max-width: 992px) {
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+}

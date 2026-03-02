@@ -1,0 +1,87 @@
+.mv-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.mv-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-sm) var(--space-md);
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s;
+}
+
+.mv-item:last-child {
+    border-bottom: none;
+}
+
+.mv-item:hover {
+    background-color: var(--background-bg);
+}
+
+.mv-player-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.mv-player-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border-color);
+    flex-shrink: 0;
+}
+
+.mv-player-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.mv-club-logo {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.mv-player-name {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--tm-accent);
+}
+
+.mv-changes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.mv-old {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+.mv-new {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.mv-new.up {
+    color: var(--tm-green);
+}
+
+.mv-new.down {
+    color: var(--tm-red);
+}
+
+.mv-new.flat {
+    color: var(--text-muted);
+}

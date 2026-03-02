@@ -1,0 +1,79 @@
+.sub-navbar {
+    background-color: var(--surface-white);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+}
+
+.sub-navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: var(--space-xs);
+    padding-bottom: var(--space-xs);
+}
+
+.league-list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+.league-list::-webkit-scrollbar {
+    height: 4px;
+}
+
+.league-item {
+    flex-shrink: 0;
+}
+
+.league-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-xs);
+    border-radius: var(--radius-sm);
+    transition: background-color 0.2s;
+}
+
+.league-link:hover {
+    background-color: var(--background-bg);
+}
+
+.league-logo {
+    height: 24px;
+    width: auto;
+    object-fit: contain;
+}
+
+.settings-btn {
+    background: none;
+    border: 1px solid var(--border-color);
+    padding: 0.3rem var(--space-sm);
+    font-size: 0.8rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    color: var(--text-main);
+    transition: background-color 0.2s;
+    white-space: nowrap;
+}
+
+.settings-btn:hover {
+    background-color: var(--background-bg);
+}
+
+@media (max-width: 768px) {
+    .sub-navbar-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-sm);
+        padding: var(--space-sm);
+    }
+
+    .sub-navbar-settings {
+        align-self: flex-end;
+    }
+}

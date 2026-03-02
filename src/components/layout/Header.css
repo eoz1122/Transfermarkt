@@ -1,0 +1,104 @@
+.header {
+    background-color: var(--tm-blue);
+    color: white;
+    padding: var(--space-md) 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-xl);
+}
+
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.header-logo img {
+    display: block;
+}
+
+.header-search {
+    flex: 1;
+    max-width: 600px;
+}
+
+.search-form {
+    display: flex;
+    width: 100%;
+    background: white;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+.search-input {
+    flex: 1;
+    padding: var(--space-sm) var(--space-md);
+    border: none;
+    outline: none;
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.search-btn {
+    background: var(--tm-accent);
+    color: white;
+    border: none;
+    padding: 0 var(--space-md);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.search-btn:hover {
+    background-color: var(--tm-blue-light);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.action-link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    color: white;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: opacity 0.2s;
+}
+
+.action-link:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .search-form {
+        display: none;
+        /* In a real app, this might toggle on mobile */
+    }
+
+    .action-text {
+        display: none;
+    }
+
+    .header-actions {
+        gap: var(--space-sm);
+    }
+}

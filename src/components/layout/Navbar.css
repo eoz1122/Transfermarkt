@@ -1,0 +1,59 @@
+.navbar {
+    background-color: var(--tm-blue-light);
+    border-bottom: 2px solid var(--tm-gold);
+}
+
+.navbar-list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.navbar-list::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+.navbar-item {
+    white-space: nowrap;
+}
+
+.navbar-link {
+    display: block;
+    color: white;
+    padding: var(--space-sm) 0;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s, opacity 0.2s;
+    position: relative;
+}
+
+.navbar-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--tm-gold);
+    transition: width 0.3s ease;
+}
+
+.navbar-link:hover::after {
+    width: 100%;
+}
+
+.navbar-link:hover {
+    text-decoration: none;
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        display: none;
+        /* Mobile menu handles this usually */
+    }
+}
